@@ -1,0 +1,176 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: lightgray;
+}
+
+/* inicio da estilização do header */
+
+header {
+    background-color: #2E4054;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+h1 {
+    margin: 0;
+    color: #468DC1;
+    padding: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    padding: 0 20px;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* inicio da estilização do main */
+
+main {
+    width: 80%;
+    margin: auto;
+    display: flex;
+}
+
+h2 {
+    border-bottom: 3px solid #468DC1;
+    padding: 8px 0;
+    margin: 0 18px 18px 0;
+}
+
+img {
+    width: 200px;
+}
+
+.principal {
+    width: 70%;
+    margin: 18px 16px;
+}
+
+.side {
+    width: 30%;
+    margin: 16px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px gray;
+    padding: 16px;
+}
+
+.conteudo {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 30%;
+    background-color: white;
+    margin: 8px 26px 8px 0;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px gray;
+    display: flex;
+    flex-direction: column;
+}
+
+.preco {
+    color: green;
+    margin-top: auto;
+}
+
+.btnAdd {
+    width: 100%;
+    background-color: #468DC1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.btnAdd:hover {
+    background-color: rgb(61, 83, 245);
+    cursor: pointer;
+}
+
+hr {
+    border: 2px solid #468DC1;
+}
+
+h3 {
+    border-bottom: 3px solid red;
+    padding: 12px 0;
+}
+
+#msg {
+    color: gray;
+    font-style: italic;
+    text-align: center;
+}
+
+#preco_total {
+    font-weight: bold;
+    text-align: right;
+}
+
+.divcompra p {
+    font-weight: bold;
+}
+
+.namebtn {
+    display: flex;
+    align-items: center;
+}
+
+.btnRem {
+    width: 80px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 6px;
+    border-radius: 4px;
+    margin-left: auto;
+}
+
+.btnRem:hover {
+    background-color: rgb(187, 0, 0);
+    cursor: pointer;
+}
+
+.valor_txt {
+    color: green;
+}
+
+/* inicio da estilização do footer */
+
+footer {
+    background-color: #2E4054;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer p {
+    color: white;
+    padding: 16px;
+}
+
+footer a {
+    text-decoration: none;
+    color: lightgray;
+    padding: 12px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

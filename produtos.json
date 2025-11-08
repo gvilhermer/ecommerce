@@ -1,0 +1,49 @@
+{
+    "mercadoria":
+    [
+        {
+            "id": 1,
+            "nome": "Smartphone Samsung Galaxy",
+            "descricao": "Smartphone com 128GB, câmera tripla e tela de 6.4 polegadas.",
+            "preco": 1300.00,
+            "imagem": "bd_imagens/21.jpg"
+        },
+        {
+            "id": 2,
+            "nome": "Notebook Dell Inspiron",
+            "descricao": "Notebook com Intel i5, 8GB RAM, SSD 256GB, tela 15.6 polegadas.",
+            "preco": 3500.00,
+            "imagem": "bd_imagens/24.jpg"
+        },
+        {
+            "id": 3,
+            "nome": "Impressora Multifuncional",
+            "descricao": "Impressora HP multifuncional colorida",
+            "preco": 400.00,
+            "imagem": "bd_imagens/20.jpg"
+        },
+        {
+            "id": 4,
+            "nome": "Smart TV LG 55\"",
+            "descricao": "Smart TV 4K UHD, 55 polegadas, WebOS e Google Assistant.",
+            "preco": 4000.00,
+            "imagem": "bd_imagens/22.jpg"
+        },
+
+        {
+            "id": 5,
+            "nome": "Teclado",
+            "descricao": "Teclado DELL com iluminação, ideal para jogos.",
+            "preco": 500.00,
+            "imagem": "bd_imagens/18.jpg"
+        },
+
+        {
+            "id": 6,
+            "nome": "Smartwatch Watch",
+            "descricao": "Relógio inteligente com GPS, monitor de saúde e resistente à água.",
+            "preco": 1000.00,
+            "imagem": "bd_imagens/23.jpg"
+        }
+    ]
+}
